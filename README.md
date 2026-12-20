@@ -2,6 +2,7 @@
 **试验中**的17mini谐波赤道仪
 
 <img width="1498" height="1347" alt="Screenshot 2026-12-20 174105" src="https://github.com/user-attachments/assets/250616ef-af5d-41e7-8b66-79518690592f" />
+<img width="1912" height="1347" alt="Screenshot 2026-12-20 174139" src="https://github.com/user-attachments/assets/5308a3e3-712e-49ca-8a51-2c5f9f6612f1" />
 
 采用了两台国华17mini-100中空谐波搭配12-36齿2GT同步轮组作为减速组⚙️：为了将体积再减小一点，把**谐波输入法兰集成到了外壳上**
 
