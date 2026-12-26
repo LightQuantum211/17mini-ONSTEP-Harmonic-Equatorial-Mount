@@ -24,6 +24,8 @@
 
 🌟**全0603贴片设计，不怕眼瞎**
 
+立创开源链接：https://oshwhub.com/peterlle/project_yepjhych?jspm=hub.zy.zp.gc1___hub.hm.zp&jlc_vid=QVBbA1UCRwdbUlIARVgKUFRVQlkMBl1eElNZVwECQQQxVlNfT1NbVVJQQFRaXztWKAkaExQVTU5BCBcOAAkbBUoFGAxRDQlbHxQMSQwL
+
 # 开发进度
 
 1️⃣本体机械配合验证✅
