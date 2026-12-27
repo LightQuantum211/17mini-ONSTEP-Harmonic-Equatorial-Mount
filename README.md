@@ -18,6 +18,8 @@
 
 🔻①赤道仪本体RA，DCE都双轴采用了各一台**国华17mini-100中空谐波减速器**，搭配12-36齿2GT同步轮组作为二级减速组⚙️，依靠周长86mm的同步带传动，**总共组合成300速比**
 
+<img width="981" height="147" alt="幻灯片1" src="https://github.com/user-attachments/assets/2bd1aea4-6acd-4a92-ad00-b5bec2e223e2" />
+
 🔻②为了将本体的体积再减小一点，把**双轴谐波输入法兰都集成到了CNC外壳上**，带来更紧凑的结构和更赏心悦目的外形
 
 <img width="1280" height="601" alt="法兰照" src="https://github.com/user-attachments/assets/c7f13e61-39f9-4a59-b372-0df48df50bea" />
