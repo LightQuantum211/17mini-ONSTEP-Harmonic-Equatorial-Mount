@@ -60,6 +60,8 @@
 
 2️⃣一体式法兰可靠性验证✅
 
+https://www.bilibili.com/video/BV16z1AzGErd/?spm_id_from=333.1387.homepage.video_card.click&vd_source=d0476bc23ee15909b0cea5e7ea9d3f81.
+
 3️⃣特制迷你纬度座装配验证✅
 
 4️⃣电路板连接电机上电测试GOTO，WIFI📡，EEPROM存储等各功能✅
