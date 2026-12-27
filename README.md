@@ -44,9 +44,6 @@
 
 觉得手拧螺丝头🔩和覆盖面板用3D打印件不好看的，🛠️可以试试全换成铝合金零件，会更加漂亮和谐一点哦
 
-<img width="1498" height="1347" alt="Screenshot 2026-12-20 174105" src="https://github.com/user-attachments/assets/250616ef-af5d-41e7-8b66-79518690592f" />
-<img width="1912" height="1347" alt="Screenshot 2026-12-20 174139" src="https://github.com/user-attachments/assets/5308a3e3-712e-49ca-8a51-2c5f9f6612f1" />
-
 # 42*37mini电路板
 
 来自雨落的超迷你电路板，麻雀虽小五脏俱全，除基本功能外**一并集成了时钟，EEPROM，蜂鸣器**（用于提示GOTO状态）等功能；四层走线，不怕干扰信号
