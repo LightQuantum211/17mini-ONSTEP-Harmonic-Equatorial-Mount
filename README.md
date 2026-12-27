@@ -52,6 +52,8 @@
 
 立创开源链接：https://oshwhub.com/peterlle/project_yepjhych?jspm=hub.zy.zp.gc1___hub.hm.zp&jlc_vid=QVBbA1UCRwdbUlIARVgKUFRVQlkMBl1eElNZVwECQQQxVlNfT1NbVVJQQFRaXztWKAkaExQVTU5BCBcOAAkbBUoFGAxRDQlbHxQMSQwL
 
+我是直接从这位朋友那儿买过来的，不得不说他焊的板子真好看
+
 # 开发进度
 
 1️⃣本体机械配合验证✅
