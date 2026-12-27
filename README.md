@@ -1,5 +1,6 @@
 # LUMINA17mini-ONSTEP-Harmonic-Equatorial-Mount
-**试验中**的17mini谐波赤道仪
+
+**试验中**的超便携大载重17mini谐波赤道仪
 
 # 为常外出的天文发烧友而生：
 
