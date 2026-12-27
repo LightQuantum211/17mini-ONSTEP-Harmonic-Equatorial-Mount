@@ -12,7 +12,7 @@
 
 ⬇️请看一下她和我的巴掌的对比💁
 
-<img width="2627" height="1914" alt="F3AC99A873304DB41DABA824A2B407FA" src="https://github.com/user-attachments/assets/b8deaea0-4bea-48eb-b1b3-9f7951a95aed" />
+<img width="2627" height="1600" alt="对比图" src="https://github.com/user-attachments/assets/19b12d39-5bfd-4064-b016-f3bc51d66bb0" />
 
 # 总体介绍
 
