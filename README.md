@@ -48,7 +48,7 @@
 
 来自雨落的超迷你电路板，麻雀虽小五脏俱全，除基本功能外**一并集成了时钟，EEPROM，蜂鸣器**（用于提示GOTO状态）等功能；四层走线，不怕干扰信号
 
-🌟**全0603贴片设计，不怕眼瞎**
+🌟**全0603贴片设计，妈妈再也不怕我眼瞎啦**
 
 立创开源链接：https://oshwhub.com/peterlle/project_yepjhych?jspm=hub.zy.zp.gc1___hub.hm.zp&jlc_vid=QVBbA1UCRwdbUlIARVgKUFRVQlkMBl1eElNZVwECQQQxVlNfT1NbVVJQQFRaXztWKAkaExQVTU5BCBcOAAkbBUoFGAxRDQlbHxQMSQwL
 
