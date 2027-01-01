@@ -4,6 +4,8 @@
 
 🔭☺️我为她起名叫LUMINA17mini
 
+<img width="2182" height="490" alt="Screenshot 2027-01-01 095319" src="https://github.com/user-attachments/assets/7fe14e32-3265-40e0-b4dc-fc73511e43a2" />
+
 # 为常外出的天文发烧友而生：
 
 **🤔当你想挎上一个双肩包就带齐所有家伙出趟远门拍摄，却发现手边没有一台趁手的赤道仪可以同其他设备一齐放入包里时，😥是否会因还要额外带上一个腰包给旅行带来不必要的负重而苦恼？**
